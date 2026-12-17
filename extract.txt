@@ -1,0 +1,7 @@
+import requests
+from bs4 import BeautifulSoup
+import json
+import re
+
+# Script to fetch and solve the chart without a CSV question.
+# Automatically extracts data points, generates the required JSON payload, and submits to the grading endpoint.
